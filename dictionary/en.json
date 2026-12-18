@@ -28,6 +28,16 @@
       "text": "Transform your body and mind"
     }
   },
+  "quickInfo": {
+    "title": "Visit us",
+    "text": "Two branches in Tbilisi — open every day from 08:00 to 23:15.",
+    "call": "Call",
+    "map": "Open on map",
+    "pricesTitle": "Prices",
+    "allPrices": "All prices",
+    "perMonth": "month",
+    "perVisit": "visit"
+  },
   "trainers": {
     "title": "TRAINERS",
     "text": "Meet our team of certified professionals dedicated to helping you reach your fitness goals and transform your life.",
@@ -42,15 +52,15 @@
   "locationsPage": {
     "header": {
       "title": "LOCATIONS",
-      "subtitle": "Find Your Nearest Reform"
+      "subtitle": "Find your nearest branch"
     },
     "cards": {
       "card1": {
-        "name": "Valhalla Echo Fitness Club",
-        "address": "2 Mark Bronshteini I Dead End",
+        "name": "Valhalla Echo — Gldani",
+        "address": "2 Mark Bronshtein I Dead End",
         "city": "Tbilisi",
         "phone": "0322560109",
-        "hours": "Open daily · Closes 11:30 PM",
+        "hours": "Open daily · 08:00–23:15",
         "features": [
           "Cardio Zone",
           "Boxing Ring",
@@ -60,11 +70,11 @@
         "image": "linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%)"
       },
       "card2": {
-        "name": "Valhalla Echo Fitness Club",
-        "address": "Giorgi Saakadze Square, Saakadze Tower",
+        "name": "Valhalla Echo — Saburtalo",
+        "address": "2 Chabukiani St (Saakadze Square)",
         "city": "Tbilisi",
         "phone": "0322560109",
-        "hours": "Open daily · Closes 11:30 PM",
+        "hours": "Open daily · 08:00–23:15",
         "features": [
           "CrossFit Area",
           "Weightlifting",
@@ -262,7 +272,7 @@
         "isDiscounted": false,
         "duration": "Monthly",
         "startTime": "08:00",
-        "endTime": "23:30",
+        "endTime": "23:15",
         "features": [
           "Full gym access",
           "All equipment usage",
@@ -363,17 +373,17 @@
     },
     "locations": [
       {
-        "name": "Valhalla Echo — Bronshteini",
-        "address": "2 Mark Bronshteini I Dead End, Tbilisi",
+        "name": "Valhalla Echo — Gldani",
+        "address": "2 Mark Bronshtein I Dead End, Tbilisi",
         "phone": "0322560109",
-        "hours": "Open daily · Closes 11:30 PM",
+        "hours": "Open daily · 08:00–23:15",
         "email": "info@valhallaecho.ge"
       },
       {
-        "name": "Valhalla Echo — Saakadze Tower",
-        "address": "Giorgi Saakadze Square, Saakadze Tower, Tbilisi",
+        "name": "Valhalla Echo — Saburtalo",
+        "address": "2 Chabukiani St (Saakadze Square), Tbilisi",
         "phone": "0322560109",
-        "hours": "Open daily · Closes 11:30 PM",
+        "hours": "Open daily · 08:00–23:15",
         "email": "info@valhallaecho.ge"
       }
     ],
@@ -382,7 +392,7 @@
       "email": "Email",
       "phone": "Phone",
       "hours": "Hours",
-      "hoursValue": "Monday - Sunday: 08:00 - 23:30",
+      "hoursValue": "Monday - Sunday: 08:00 - 23:15",
       "followUs": "Follow Us",
       "ourLocations": "Our Locations",
       "sending": "Sending..."
