@@ -31,91 +31,110 @@ export default function ActivityCard({
 }: ActivityCardProps) {
   const displayName =
     lang === "ka" && activity.nameKa ? activity.nameKa : activity.name;
+  const accent = activity.color || "#e11d1d";
 
   return (
-    <div
-      style={{
-        borderRadius: "12px",
-        overflow: "hidden",
-        opacity: isVisible ? 1 : 0,
-        transform: isVisible ? "translateY(0)" : "translateY(30px)",
-        transition: `opacity 0.6s ease ${index * 0.12}s, transform 0.6s ease ${index * 0.12}s`,
-        position: "relative",
-        aspectRatio: "3 / 2",
-        cursor: "pointer",
-        border: "1px solid rgba(225, 29, 29, 0.35)",
-      }}
-    >
-      <Image
-        src="/assets/images/activities.png"
-        alt={displayName}
-        fill
-        style={{ objectFit: "cover" }}
-        loading="lazy"
-      />
-
-      {/* Overlay */}
+    <>
+      <style>{`
+        .activity-card .activity-img { transition: transform 0.6s ease; }
+        .activity-card:hover .activity-img { transform: scale(1.06); }
+        .activity-card:hover { box-shadow: 0 10px 40px rgba(66, 194, 202, 0.18); }
+      `}</style>
       <div
+        className="activity-card"
         style={{
-          position: "absolute",
-          inset: 0,
-          background:
-            "linear-gradient(to bottom, rgba(0,0,0,0.1) 30%, rgba(0,0,0,0.78) 100%)",
-          zIndex: 1,
-        }}
-      />
-
-      {/* Duration — top right */}
-      <div
-        style={{
-          position: "absolute",
-          top: "1rem",
-          right: "1rem",
-          zIndex: 2,
-          display: "inline-flex",
-          alignItems: "center",
-          gap: "0.3rem",
-          color: "rgba(255,255,255,0.75)",
-          fontSize: "0.72rem",
-          fontWeight: 600,
-          letterSpacing: "0.05em",
+          borderRadius: "16px",
+          overflow: "hidden",
+          opacity: isVisible ? 1 : 0,
+          transform: isVisible ? "translateY(0)" : "translateY(30px)",
+          transition: `opacity 0.6s ease ${index * 0.08}s, transform 0.6s ease ${index * 0.08}s, box-shadow 0.3s ease`,
+          position: "relative",
+          aspectRatio: "3 / 2",
+          border: `1px solid ${accent}55`,
+          background: "#0b0b0b",
         }}
       >
-        <Clock size={11} strokeWidth={2} />
-        {activity.duration}
-      </div>
+        <Image
+          className="activity-img"
+          src={activity.image || "/assets/images/activities.png"}
+          alt={displayName}
+          fill
+          sizes="(max-width: 864px) 100vw, 33vw"
+          style={{ objectFit: "cover" }}
+          loading="lazy"
+        />
 
-      {/* Title — centered in the empty upper space of the image */}
-      <div
-        style={{
-          position: "absolute",
-          top: "30%",
-          left: 0,
-          right: 0,
-          zIndex: 2,
-          display: "flex",
-          justifyContent: "center",
-        }}
-      >
-        <h3
+        {/* Dark fade so the name is always readable */}
+        <div
           style={{
-            margin: 0,
-            fontSize: "clamp(1.6rem, 4vw, 2.4rem)",
-            fontWeight: 900,
+            position: "absolute",
+            inset: 0,
             background:
-              "linear-gradient(90deg, #cc0000, #e11d1d, #42c2ca, #2dd4bf)",
-            WebkitBackgroundClip: "text",
-            WebkitTextFillColor: "transparent",
-            backgroundClip: "text",
-            textTransform: "uppercase",
-            letterSpacing: "0.05em",
-            lineHeight: 1.2,
-            filter: "drop-shadow(0 0 30px rgba(200,0,0,0.3))",
+              "linear-gradient(to bottom, rgba(0,0,0,0.05) 25%, rgba(0,0,0,0.55) 60%, rgba(0,0,0,0.92) 100%)",
+            zIndex: 1,
+          }}
+        />
+
+        {/* Duration — top right */}
+        <div
+          style={{
+            position: "absolute",
+            top: "0.9rem",
+            right: "0.9rem",
+            zIndex: 2,
+            display: "inline-flex",
+            alignItems: "center",
+            gap: "0.35rem",
+            color: "#fff",
+            fontSize: "0.78rem",
+            fontWeight: 700,
+            letterSpacing: "0.04em",
+            padding: "0.35rem 0.7rem",
+            borderRadius: "999px",
+            background: "rgba(0,0,0,0.55)",
+            border: "1px solid rgba(255,255,255,0.15)",
+            backdropFilter: "blur(6px)",
           }}
         >
-          {displayName}
-        </h3>
+          <Clock size={12} strokeWidth={2.2} />
+          {activity.duration}
+        </div>
+
+        {/* Name — bottom left */}
+        <div
+          style={{
+            position: "absolute",
+            left: "1.25rem",
+            right: "1.25rem",
+            bottom: "1.1rem",
+            zIndex: 2,
+          }}
+        >
+          <h3
+            style={{
+              margin: 0,
+              fontSize: "clamp(1.6rem, 3.2vw, 2.2rem)",
+              fontWeight: 900,
+              color: "#fff",
+              textTransform: "uppercase",
+              letterSpacing: "0.04em",
+              lineHeight: 1.15,
+              textShadow: "0 2px 18px rgba(0,0,0,0.8)",
+            }}
+          >
+            {displayName}
+          </h3>
+          <div
+            style={{
+              marginTop: "0.55rem",
+              width: "56px",
+              height: "3px",
+              borderRadius: "3px",
+              background: `linear-gradient(90deg, ${accent}, #42c2ca)`,
+            }}
+          />
+        </div>
       </div>
-    </div>
+    </>
   );
 }
