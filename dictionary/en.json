@@ -303,7 +303,7 @@
       "singleVisit": {
         "name": "Single Visit",
         "description": "One-time access for a single workout session",
-        "price": 15,
+        "price": 20,
         "oldPrice": null,
         "isDiscounted": false,
         "duration": "Per Visit",
@@ -368,7 +368,7 @@
     },
     "intro": "Have questions or ready to start your fitness journey? Reach out to us today and let's transform together.",
     "contactInfo": {
-      "email": "info@valhallaecho.ge",
+      "email": "valhallaechofitnessclub@gmail.com",
       "phone": "0322560109"
     },
     "locations": [
@@ -377,14 +377,14 @@
         "address": "2 Mark Bronshtein I Dead End, Tbilisi",
         "phone": "0322560109",
         "hours": "Open daily · 08:00–23:15",
-        "email": "info@valhallaecho.ge"
+        "email": "valhallaechofitnessclub@gmail.com"
       },
       {
         "name": "Valhalla Echo — Saburtalo",
         "address": "2 Chabukiani St (Saakadze Square), Tbilisi",
         "phone": "0322560109",
         "hours": "Open daily · 08:00–23:15",
-        "email": "info@valhallaecho.ge"
+        "email": "valhallaechofitnessclub@gmail.com"
       }
     ],
     "quickContact": {

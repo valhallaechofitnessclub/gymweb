@@ -303,7 +303,7 @@
       "singleVisit": {
         "name": "ერთჯერადი ვიზიტი",
         "description": "ერთჯერადი წვდომა ერთი ვარჯიშისთვის",
-        "price": 15,
+        "price": 20,
         "oldPrice": null,
         "isDiscounted": false,
         "duration": "ვიზიტი",
@@ -368,7 +368,7 @@
     },
     "intro": "გაქვთ კითხვები ან მზად ხართ დაიწყოთ ფიტნეს მოგზაურობა? დაგვიკავშირდით დღეს და ერთად გავდიდოთ.",
     "contactInfo": {
-      "email": "info@valhallaecho.ge",
+      "email": "valhallaechofitnessclub@gmail.com",
       "phone": "0322560109"
     },
     "locations": [
@@ -377,14 +377,14 @@
         "address": "მარკ ბრონშტეინის I ჩიხი 2, თბილისი",
         "phone": "0322560109",
         "hours": "ყოველდღე · 08:00–23:15",
-        "email": "info@valhallaecho.ge"
+        "email": "valhallaechofitnessclub@gmail.com"
       },
       {
         "name": "ვალჰალა ექო — საბურთალო",
         "address": "ჭაბუკიანის 2 (სააკაძის მოედანი), თბილისი",
         "phone": "0322560109",
         "hours": "ყოველდღე · 08:00–23:15",
-        "email": "info@valhallaecho.ge"
+        "email": "valhallaechofitnessclub@gmail.com"
       }
     ],
     "quickContact": {
