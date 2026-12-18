@@ -6,25 +6,56 @@ import Footer from "./sections/Footer";
 
 import type { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: "Valhalla Echo Fitness Club",
-  description: "Premium gym in Tbilisi, Georgia",
-  icons: {
-    icon: "/favicon.ico",
+const SEO = {
+  ge: {
+    title: "Valhalla Echo Fitness Club — ფიტნეს კლუბი თბილისში",
+    description:
+      "ფიტნეს კლუბი საბურთალოზე (ჭაბუკიანის 2) და გლდანში (მარკ ბრონშტეინის I ჩიხი 2). ღიაა ყოველდღე 08:00–23:15. ტელ: 032 256 01 09.",
+    locale: "ka_GE",
   },
-  openGraph: {
-    title: "Valhalla Echo Fitness Club",
-    description: "Premium gym in Tbilisi, Georgia",
-    url: "https://valhalla-echo-fitness.com",
-    images: [
-      {
-        url: "https://valhalla-echo-fitness.com/og-image.png",
-        width: 1200,
-        height: 630,
-      },
-    ],
+  en: {
+    title: "Valhalla Echo Fitness Club — Gym in Tbilisi",
+    description:
+      "Gym in Tbilisi with two branches: Saburtalo (2 Chabukiani St) and Gldani (2 Mark Bronshtein I Dead End). Open daily 08:00–23:15. Tel: +995 32 256 01 09.",
+    locale: "en_US",
   },
-};
+} as const;
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  const seo = lang === "ge" ? SEO.ge : SEO.en;
+  return {
+    metadataBase: new URL("https://valhalla-echo-fitness.com"),
+    title: seo.title,
+    description: seo.description,
+    icons: {
+      icon: "/favicon.ico",
+    },
+    alternates: {
+      canonical: `/${lang === "ge" ? "ge" : "en"}`,
+      languages: { ka: "/ge", en: "/en" },
+    },
+    openGraph: {
+      title: seo.title,
+      description: seo.description,
+      url: `https://valhalla-echo-fitness.com/${lang === "ge" ? "ge" : "en"}`,
+      siteName: "Valhalla Echo Fitness Club",
+      locale: seo.locale,
+      type: "website",
+      images: [
+        {
+          url: "https://valhalla-echo-fitness.com/og-image.jpg",
+          width: 1200,
+          height: 630,
+        },
+      ],
+    },
+  };
+}
 
 export default async function RootLayout({
   children,

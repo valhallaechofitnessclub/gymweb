@@ -41,7 +41,7 @@ export default function Pricing() {
 
           { label: "ტელეფონი", value: contactData.contactInfo.phone },
           { label: "instagram", value: "valhallaecho_fitness_club" },
-          { label: "facebook", value: "VALHALLAECHO-fitness.club" },
+          { label: "facebook", value: "Valhalla Echo Fitness Club" },
         ]
       : [
           {
@@ -51,7 +51,7 @@ export default function Pricing() {
           },
           { label: "phone", value: contactData.contactInfo.phone },
           { label: "instagram", value: "valhallaecho_fitness_club" },
-          { label: "facebook", value: "VALHALLAECHO-fitness.club" },
+          { label: "facebook", value: "Valhalla Echo Fitness Club" },
         ];
 
   return (

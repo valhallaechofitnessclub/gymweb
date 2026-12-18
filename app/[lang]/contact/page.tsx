@@ -41,7 +41,7 @@ export default function ContactPage() {
       icon: <Phone size={28} />,
       label: contactDict.quickContact.phone,
       value: "0322560109",
-      href: "tel:557573731",
+      href: "tel:+995322560109",
       color: RED,
     },
     {

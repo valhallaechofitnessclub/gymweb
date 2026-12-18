@@ -179,7 +179,7 @@ interface LocationCardProps {
   lang?: "en" | "ka";
 }
 
-const MAP_LINKS = [
+export const MAP_LINKS = [
   "https://www.google.com/maps/place/Valhalla+Echo+Fitness+Club/@41.7879714,44.8150725,15z/data=!4m10!1m2!2m1!1svalhalla+echo+fitness!3m6!1s0x40446d0070363033:0x7110fa5b707e3608!8m2!3d41.7879714!4d44.8150725!15sChV2YWxoYWxsYSBlY2hvIGZpdG5lc3OSAQNneW3gAQA!16s%2Fg%2F11ydz1ny9s?entry=ttu&g_ep=EgoyMDI2MDIxMC4wIKXMDSoASAFQAw%3D%3D",
   "https://www.google.com/maps/place/vallhallaecho+fitness+club/@41.7235847,44.7762972,15z/data=!4m10!1m2!2m1!1svalhalla+echo+fitness!3m6!1s0x404473bd8d8e43bb:0x381ac90e0973cbd2!8m2!3d41.7235847!4d44.7762972!15sChV2YWxoYWxsYSBlY2hvIGZpdG5lc3NaFyIVdmFsaGFsbGEgZWNobyBmaXRuZXNzkgEOZml0bmVzc19jZW50ZXKaASNDaFpEU1VoTk1HOW5TMFZKUTBGblNVUnNkWFZwU1VGbkVBReABAPoBBQiPARA4!16s%2Fg%2F11s8k7tmd6?entry=ttu&g_ep=EgoyMDI2MDIxMC4wIKXMDSoASAFQAw%3D%3D",
 ];

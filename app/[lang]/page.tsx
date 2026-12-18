@@ -6,6 +6,7 @@ import Hero from './sections/Hero';
 import CardSection from './sections/CardSection';
 import Trainers from './sections/Trainers';
 import Locations from './sections/Locations';
+import QuickInfo from './sections/QuickInfo';
 
 
 export default function Home() {
@@ -15,6 +16,7 @@ export default function Home() {
     <div className="bg-black min-h-screen">
       <Hero />
       <CardSection dict={dict.cards} />
+      <QuickInfo />
       <Trainers lang={lang as 'en' | 'ge'} dict={dict.trainers} />
       <Locations lang={lang as 'en' | 'ge'} dict={dict.locations} />
     </div>
