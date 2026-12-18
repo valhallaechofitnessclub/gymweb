@@ -32,8 +32,8 @@ export default function ContactPage() {
       id: "email",
       icon: <Mail size={28} />,
       label: contactDict.quickContact.email,
-      value: "info@valhallaecho.ge",
-      href: "mailto:info@valhallaecho.ge",
+      value: contactDict.contactInfo.email,
+      href: `mailto:${contactDict.contactInfo.email}`,
       color: ACCENT,
     },
     {
