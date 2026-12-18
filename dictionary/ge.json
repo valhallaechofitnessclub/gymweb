@@ -96,13 +96,6 @@
     },
     "trainers": [
       {
-        "id": 1,
-        "name": "დავით კაკრიაშვილი",
-        "specialty": "ბოქსი",
-        "location": "საბურთალო",
-        "image": "davitkakriashvili.png"
-      },
-      {
         "id": 2,
         "name": "ლაშა ბუჯიაშვილი",
         "specialty": "პერსონალური მწვრთნელი",
@@ -115,27 +108,6 @@
         "specialty": "პერსონალური მწვრთნელი",
         "location": "საბურთალო",
         "image": "gigokvaliashvili.png"
-      },
-      {
-        "id": 4,
-        "name": "გიორგი დეკანოზიშვილი",
-        "specialty": "ბოქსი",
-        "location": "საბურთალო & გლდანი",
-        "image": "giorgidekanozishvili.png"
-      },
-      {
-        "id": 5,
-        "name": "გიორგი დურგლიშვილი",
-        "specialty": "პერსონალური მწვრთნელი",
-        "location": "საბურთალო",
-        "image": "giorgidurglishvili.png"
-      },
-      {
-        "id": 6,
-        "name": "გიორგი გურჩიანი",
-        "specialty": "პერსონალური მწვრთნელი",
-        "location": "გლდანი",
-        "image": "giorgigurchiani.png"
       },
       {
         "id": 7,
@@ -187,13 +159,6 @@
         "image": "ototadumadze.png"
       },
       {
-        "id": 14,
-        "name": "სალი შუბიტიძე",
-        "specialty": "პერსონალური მწვრთნელი",
-        "location": "გლდანი",
-        "image": "salishubitidze.png"
-      },
-      {
         "id": 15,
         "name": "შაკო ოდიშვილი",
         "specialty": "პერსონალური მწვრთნელი",
@@ -215,13 +180,6 @@
         "image": "tekomeshveliani.png"
       },
       {
-        "id": 18,
-        "name": "ვახო ახვლედიანი",
-        "specialty": "პერსონალური მწვრთნელი",
-        "location": "საბურთალო",
-        "image": "vakhoakhvlediani.png"
-      },
-      {
         "id": 19,
         "name": "დიტო დვალი",
         "specialty": "პერსონალური მწვრთნელი",
@@ -241,13 +199,6 @@
         "specialty": "პერსონალური მწვრთნელი",
         "location": "საბურთალო",
         "image": "rusolutidze.png"
-      },
-      {
-        "id": 22,
-        "name": "გიორგი ნიკოლაძე",
-        "specialty": "ბოქსი",
-        "location": "გლდანი",
-        "image": "giorginikoladze.png"
       },
       {
         "id": 23,
@@ -333,6 +284,10 @@
       },
       "boxing": {
         "name": "კრივი",
+        "duration": "60 წთ"
+      },
+      "mma": {
+        "name": "MMA",
         "duration": "60 წთ"
       },
       "cardio": {
